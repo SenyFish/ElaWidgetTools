@@ -152,6 +152,16 @@ void ElaContentDialog::setRightButtonText(QString text)
     d->_rightButton->setText(text);
 }
 
+void ElaContentDialog::setMiddleButtonVisible(bool visible)
+{
+    Q_D(ElaContentDialog);
+    if (!d->_middleButton) {
+        return;
+    }
+    d->_middleButton->setVisible(visible);
+    d->_middleButton->setEnabled(visible);
+}
+
 void ElaContentDialog::close()
 {
     Q_D(ElaContentDialog);

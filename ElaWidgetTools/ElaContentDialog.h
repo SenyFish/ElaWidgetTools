@@ -22,6 +22,7 @@ public:
     void setLeftButtonText(QString text);
     void setMiddleButtonText(QString text);
     void setRightButtonText(QString text);
+    void setMiddleButtonVisible(bool visible);
 
     void close();
 Q_SIGNALS:
